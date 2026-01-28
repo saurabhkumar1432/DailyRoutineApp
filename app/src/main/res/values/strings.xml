@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DailyFlow</string>
+    <string name="welcome_title">Build habits.\nStay focused.</string>
+    <string name="welcome_subtitle">Your personal routine builder.\nSimple, private, and works completely offline.</string>
+    <string name="create_routine">Create My Daily Routine</string>
+    <string name="offline_ready">Offline Ready</string>
+    <string name="no_account">No account required. Your data stays on this device.</string>
+</resources>

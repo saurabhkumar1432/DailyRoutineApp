@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background -->
+    <path
+        android:fillColor="#102213"
+        android:pathData="M0,0h108v108h-108z"/>
+    
+    <!-- Circular background glow -->
+    <path
+        android:fillColor="#13ec37"
+        android:pathData="M54,18 A36,36 0 1,1 54,90 A36,36 0 1,1 54,18 Z"
+        android:fillAlpha="0.15"/>
+    
+    <!-- Main circle outline -->
+    <path
+        android:strokeColor="#13ec37"
+        android:strokeWidth="3.5"
+        android:fillColor="#162619"
+        android:pathData="M54,28 A26,26 0 1,1 54,80 A26,26 0 1,1 54,28 Z"/>
+    
+    <!-- Checkmark circle (top right) -->
+    <path
+        android:fillColor="#13ec37"
+        android:pathData="M68,38 A6,6 0 1,1 68,50 A6,6 0 1,1 68,38 Z"/>
+    
+    <!-- Checkmark inside circle -->
+    <path
+        android:strokeColor="#102213"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M65,44 L67,46 L71,42"/>
+    
+    <!-- Clock hands forming a check/tick shape -->
+    <!-- Short hand (hour) pointing up-right -->
+    <path
+        android:strokeColor="#13ec37"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L60,48"/>
+    
+    <!-- Long hand (minute) pointing down-right -->
+    <path
+        android:strokeColor="#13ec37"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L64,64"/>
+    
+    <!-- Center dot -->
+    <path
+        android:fillColor="#13ec37"
+        android:pathData="M54,54 m-3,0 a3,3 0 1,1 6,0 a3,3 0 1,1 -6,0"/>
+    
+    <!-- Small dots for 12, 3, 6, 9 positions -->
+    <path
+        android:fillColor="#13ec37"
+        android:fillAlpha="0.5"
+        android:pathData="M54,32 m-1.5,0 a1.5,1.5 0 1,1 3,0 a1.5,1.5 0 1,1 -3,0"/>
+    <path
+        android:fillColor="#13ec37"
+        android:fillAlpha="0.5"
+        android:pathData="M76,54 m-1.5,0 a1.5,1.5 0 1,1 3,0 a1.5,1.5 0 1,1 -3,0"/>
+    <path
+        android:fillColor="#13ec37"
+        android:fillAlpha="0.5"
+        android:pathData="M54,76 m-1.5,0 a1.5,1.5 0 1,1 3,0 a1.5,1.5 0 1,1 -3,0"/>
+    <path
+        android:fillColor="#13ec37"
+        android:fillAlpha="0.5"
+        android:pathData="M32,54 m-1.5,0 a1.5,1.5 0 1,1 3,0 a1.5,1.5 0 1,1 -3,0"/>
+</vector>
